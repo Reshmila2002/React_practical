@@ -1,1 +1,1 @@
-# Lab-10
+# React practical
