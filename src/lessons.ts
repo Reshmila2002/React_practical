@@ -1,0 +1,28 @@
+export const lessons = [
+  'Hello World and JSX', 'Bootstrap lists, events, state and props',
+  'Children, DevTools and dismissible alerts', 'Employee table with dummy data',
+  'Header, footer and GET REST API', 'React Router navigation',
+  'Controlled form and console submission', 'POST REST API and validation',
+  'Update and delete employees',
+];
+export const screenshots = [
+  { lesson: 1, title: 'Hello World', path: '/lessons/1', action: 'Capture the Hello World! component output.' },
+  { lesson: 2, title: 'Bootstrap city lists and independent state', path: '/lessons/2', action: 'Select Kandy in the first list and Galle in the second. Capture the different active selections, the parent callback message and the empty-list output.' },
+  { lesson: 2, title: 'Click event console output', path: '/lessons/2', action: 'Open F12 > Console. Click Colombo. Capture City index and Selected city logs alongside the city lists.' },
+  { lesson: 3, title: 'Children inside a Bootstrap alert', path: '/lessons/3', action: 'Capture the warning alert with its heading, paragraph and close button.' },
+  { lesson: 3, title: 'Browser alert on dismiss', path: '/lessons/3', action: 'Click the close button and capture the browser dialog before pressing OK.' },
+  { lesson: 3, title: 'Dismissed alert', path: '/lessons/3', action: 'Press OK in the dialog and capture the dismissed message.' },
+  { lesson: 3, title: 'React Developer Tools', path: '/lessons/3', action: 'Install React Developer Tools if needed. Restore the alert, open F12 > Components, select Hi and capture its children/props with the app visible.' },
+  { lesson: 4, title: 'Dummy employee table', path: '/lessons/4', action: 'Capture Sandip, Navod and Amara in the striped table.' },
+  { lesson: 5, title: 'Employees fetched with Axios', path: '/lessons/5', action: 'Open F12 > Network > Fetch/XHR and reload. Capture the API employee list, header/footer and successful GET employees request.' },
+  { lesson: 6, title: 'Root route', path: '/', action: 'Capture the employee list and browser address at the root route.' },
+  { lesson: 6, title: 'Employees portal route', path: '/employees', action: 'Capture Welcome to the Employees Portal and the /employees browser address.' },
+  { lesson: 7, title: 'Controlled add employee form', path: '/lessons/7/add-employee', action: 'Enter Nimal, Silva and nimal@example.com. Capture the populated form.' },
+  { lesson: 7, title: 'Console submission and navigation', path: '/lessons/7/add-employee', action: 'Enable Preserve log in Console. Submit the filled form. Capture the logged object and the returned lesson page. This step does not save to the API.' },
+  { lesson: 8, title: 'Required field validation', path: '/add-employee', action: 'Submit the empty form. Capture All fields are required!.' },
+  { lesson: 8, title: 'POST request', path: '/add-employee', action: 'Open Network and enable Preserve log. Fill Nimal, Silva, nimal@example.com and submit. Capture POST employees with status 201 (select Headers to show method/status), with the returned list visible.' },
+  { lesson: 8, title: 'Saved employee', path: '/', action: 'Capture the new Nimal Silva row and success message. Reload and verify the row remains; the backend stores it in server/data/employees.json.' },
+  { lesson: 9, title: 'Update form prefilled by ID', path: '/', action: 'Click Update on Nimal. Capture the prefilled Update Employee form and /update-employee/ID address.' },
+  { lesson: 9, title: 'PUT request and updated employee', path: '/', action: 'Change Nimal to Nimal Updated. In Network enable Preserve log, submit, then select the PUT request Headers. Capture its status 200 and the updated list row.' },
+  { lesson: 9, title: 'DELETE request and refreshed list', path: '/', action: 'With Network Preserve log on, delete only the Nimal Updated test row. Select DELETE request Headers and capture status 200, success message and the remaining list.' },
+];

@@ -1,0 +1,33 @@
+:root { font-family: Arial, sans-serif; }
+body { margin: 0; background: #f6f8fb; color: #243247; }
+.app-shell { min-height: 100vh; display: flex; flex-direction: column; }
+.navbar-brand { font-weight: 600; }
+.student-banner { font-size: .9rem; color: #52637b; }
+.lesson-nav { display: flex; flex-wrap: wrap; gap: .45rem; border-bottom: 1px solid #dce3ed; padding-bottom: 1rem; }
+.lesson-nav a { text-decoration: none; background: white; color: #24569c; border: 1px solid #dce3ed; border-radius: .35rem; padding: .4rem .7rem; font-size: .85rem; }
+.lesson-nav a.active { color: white; background: #0d6efd; border-color: #0d6efd; }
+main { background: white; border: 1px solid #e0e6ef; border-radius: .65rem; padding: 2rem; }
+.lesson-label { color: #58708d; font-size: .85rem; margin-bottom: .8rem; }
+.city-button { display: block; width: 100%; background: none; border: 0; color: inherit; text-align: left; padding: .2rem; }
+.city-button:focus-visible { outline: 2px solid currentColor; }
+.employee-form { max-width: 620px; }
+.report-cover { padding: 3rem 0; }
+.report-cover h1 { margin: 2rem 0; }
+.report-shot { padding: 2rem 0; border-top: 1px solid #dce3ed; }
+.report-shot h2 { font-size: 1.4rem; }
+.report-shot img { width: 100%; height: auto; border: 1px solid #ddd; }
+.report-caption { font-size: .8rem; margin-top: .7rem; color: #52637b; }
+.screenshot-placeholder { padding: 3rem; background: #f5f7fa; border: 1px dashed #aab8cc; text-align: center; }
+@media (max-width: 700px) { main { padding: 1rem; } .navbar-brand { font-size: 1rem; } }
+@page { size: A4 landscape; margin: 12mm; }
+@media print {
+  body, main { background: white; }
+  header, footer, .student-banner, .lesson-nav, .report-controls { display: none !important; }
+  .container, main { max-width: none; padding: 0 !important; margin: 0; border: 0; }
+  .report-cover { break-after: page; padding: 25mm 10mm; }
+  .report-shot { break-after: page; break-inside: avoid; padding: 0; border: 0; height: 180mm; }
+  .report-shot:last-child { break-after: auto; }
+  .report-shot img { display: block; width: auto; max-width: 100%; max-height: 140mm; object-fit: contain; margin: 3mm auto; }
+  .report-shot h2 { font-size: 16pt; margin: 2mm 0; }
+  .lesson-label { margin-bottom: 1mm; }
+}
